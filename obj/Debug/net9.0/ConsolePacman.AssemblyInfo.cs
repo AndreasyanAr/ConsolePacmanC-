@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsolePacman")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+320936c62c29041570cd448edaa9eb288466914a")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsolePacman")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsolePacman")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
