@@ -32,7 +32,7 @@ int userPosX = 1, userPosY = 11; // this variballes is responsible for the playe
 int highMap = map.GetLength(0);
 int lenMap = map.GetLength(1);
 int TimeoutMs = 30;
-Console.CursorVisible = true;
+Console.CursorVisible = false;
 
 void PrintMap()
 {
